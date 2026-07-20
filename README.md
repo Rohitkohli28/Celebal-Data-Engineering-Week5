@@ -23,7 +23,7 @@ The objective of this assignment is to gain hands-on experience with Apache Spar
 
 | Details | Information |
 |---------|-------------|
-| **Name** | Rohit Kohli |
+| **Name** | Rohit Kumar Kohli |
 | **College** | DIT University, Dehradun |
 | **Course** | B.Tech Computer Science & Engineering |
 | **Semester** | 5th Semester |
